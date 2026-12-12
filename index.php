@@ -1,4 +1,10 @@
-<?php require 'partials/header.php'; ?>
+<?php
+require_once 'functions.php';
+
+$title = 'Home';
+
+require 'partials/header.php';
+?>
 
   <main>
     <section class="hero">

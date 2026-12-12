@@ -1,4 +1,10 @@
-<?php require 'partials/header.php'; ?>
+<?php
+require_once 'functions.php';
+
+$title = 'Line-up';
+
+require 'partials/header.php';
+?>
 
   <main class="container">
     <section class="page-title">
