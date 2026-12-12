@@ -1,23 +1,4 @@
-<!DOCTYPE html>
-<html lang="nl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Info · Zomerfestival</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="site-header">
-    <a href="index.php" class="logo">Zomer<span>festival</span></a>
-    <nav class="nav">
-      <a href="index.php">Home</a>
-      <a href="lineup.php">Line-up</a>
-      <a href="tickets.php">Tickets</a>
-      <a href="info.php" class="current">Info</a>
-      <a href="nieuws.php">Nieuws</a>
-      <a href="contact.php">Contact</a>
-    </nav>
-  </header>
+<?php require 'partials/header.php'; ?>
 
   <main class="container">
     <section class="page-title">
@@ -57,26 +38,4 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <section class="newsletter">
-      <div class="container">
-        <h2>Mis geen enkele act</h2>
-        <p>Eén mail per maand, met de nieuwe namen zodra ze bekend zijn.</p>
-        <form class="newsletter__form" action="#" method="post">
-          <label for="newsletter-email" class="visually-hidden">Je e-mailadres</label>
-          <input type="email" id="newsletter-email" name="email" placeholder="jij@voorbeeld.be" required>
-          <button type="submit" class="button button--light">Inschrijven</button>
-        </form>
-      </div>
-    </section>
-    <div class="container site-footer__bottom">
-      <p>Zomerfestival · 13 tot 15 augustus 2027 · Antwerpen</p>
-      <nav class="site-footer__links">
-        <a href="info.php">Info</a>
-        <a href="contact.php">Contact</a>
-        <a href="https://www.instagram.com/">Instagram</a>
-      </nav>
-    </div>
-  </footer>
-</body>
-</html>
+<?php require 'partials/footer.php'; ?>
