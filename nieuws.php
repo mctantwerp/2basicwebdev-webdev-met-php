@@ -8,14 +8,14 @@
 </head>
 <body>
   <header class="site-header">
-    <a href="index.html" class="logo">Zomer<span>festival</span></a>
+    <a href="index.php" class="logo">Zomer<span>festival</span></a>
     <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="lineup.html">Line-up</a>
-      <a href="tickets.html">Tickets</a>
-      <a href="info.html">Info</a>
-      <a href="nieuws.html" class="current">Nieuws</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.php">Home</a>
+      <a href="lineup.php">Line-up</a>
+      <a href="tickets.php">Tickets</a>
+      <a href="info.php">Info</a>
+      <a href="nieuws.php" class="current">Nieuws</a>
+      <a href="contact.php">Contact</a>
     </nav>
   </header>
 
@@ -58,8 +58,8 @@
     <div class="container site-footer__bottom">
       <p>Zomerfestival · 13 tot 15 augustus 2027 · Antwerpen</p>
       <nav class="site-footer__links">
-        <a href="info.html">Info</a>
-        <a href="contact.html">Contact</a>
+        <a href="info.php">Info</a>
+        <a href="contact.php">Contact</a>
         <a href="https://www.instagram.com/">Instagram</a>
       </nav>
     </div>

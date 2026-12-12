@@ -8,14 +8,14 @@
 </head>
 <body>
   <header class="site-header site-header--overlay">
-    <a href="index.html" class="logo">Zomer<span>festival</span></a>
+    <a href="index.php" class="logo">Zomer<span>festival</span></a>
     <nav class="nav">
-      <a href="index.html" class="current">Home</a>
-      <a href="lineup.html">Line-up</a>
-      <a href="tickets.html">Tickets</a>
-      <a href="info.html">Info</a>
-      <a href="nieuws.html">Nieuws</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.php" class="current">Home</a>
+      <a href="lineup.php">Line-up</a>
+      <a href="tickets.php">Tickets</a>
+      <a href="info.php">Info</a>
+      <a href="nieuws.php">Nieuws</a>
+      <a href="contact.php">Contact</a>
     </nav>
   </header>
 
@@ -24,7 +24,7 @@
       <div>
         <h1>Zomerfestival</h1>
         <p class="hero__date">13, 14 en 15 augustus 2027 · Antwerpen</p>
-        <a href="tickets.html" class="button">Koop je tickets</a>
+        <a href="tickets.php" class="button">Koop je tickets</a>
       </div>
     </section>
 
@@ -45,7 +45,7 @@
             <p>Zondag, met de volledige band</p>
           </article>
         </div>
-        <a href="lineup.html" class="button button--light">Bekijk de line-up</a>
+        <a href="lineup.php" class="button button--light">Bekijk de line-up</a>
       </div>
     </section>
 
@@ -57,13 +57,13 @@
             <span class="card__date">2 december</span>
             <h3>De eerste namen zijn binnen</h3>
             <p>De Nachtploeg, Lila Storm en Kapitein Koraal openen de affiche.</p>
-            <a href="nieuws.html" class="button">Lees meer</a>
+            <a href="nieuws.php" class="button">Lees meer</a>
           </article>
           <article class="card">
             <span class="card__date">18 november</span>
             <h3>Early bird is uitverkocht</h3>
             <p>Combitickets zijn er nog, aan de gewone prijs.</p>
-            <a href="nieuws.html" class="button">Lees meer</a>
+            <a href="nieuws.php" class="button">Lees meer</a>
           </article>
         </div>
       </div>
@@ -85,8 +85,8 @@
     <div class="container site-footer__bottom">
       <p>Zomerfestival · 13 tot 15 augustus 2027 · Antwerpen</p>
       <nav class="site-footer__links">
-        <a href="info.html">Info</a>
-        <a href="contact.html">Contact</a>
+        <a href="info.php">Info</a>
+        <a href="contact.php">Contact</a>
         <a href="https://www.instagram.com/">Instagram</a>
       </nav>
     </div>

@@ -8,14 +8,14 @@
 </head>
 <body>
   <header class="site-header">
-    <a href="index.html" class="logo">Zomer<span>festival</span></a>
+    <a href="index.php" class="logo">Zomer<span>festival</span></a>
     <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="lineup.html">Line-up</a>
-      <a href="tickets.html" class="current">Tickets</a>
-      <a href="info.html">Info</a>
-      <a href="nieuws.html">Nieuws</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.php">Home</a>
+      <a href="lineup.php">Line-up</a>
+      <a href="tickets.php" class="current">Tickets</a>
+      <a href="info.php">Info</a>
+      <a href="nieuws.php">Nieuws</a>
+      <a href="contact.php">Contact</a>
     </nav>
   </header>
 
@@ -30,19 +30,19 @@
         <h2>Dagticket</h2>
         <span class="price">€ 69</span>
         <p>Eén dag naar keuze, van 14:00 tot 02:00.</p>
-        <a href="contact.html" class="button">Bestellen</a>
+        <a href="contact.php" class="button">Bestellen</a>
       </article>
       <article class="card card--featured">
         <h2>Combiticket</h2>
         <span class="price">€ 159</span>
         <p>Alle drie de dagen. Het populairste ticket.</p>
-        <a href="contact.html" class="button button--light">Bestellen</a>
+        <a href="contact.php" class="button button--light">Bestellen</a>
       </article>
       <article class="card">
         <h2>Camping</h2>
         <span class="price">€ 35</span>
         <p>Enkel samen met een combiticket. Open van donderdag tot maandag.</p>
-        <a href="contact.html" class="button">Bestellen</a>
+        <a href="contact.php" class="button">Bestellen</a>
       </article>
     </section>
   </main>
@@ -62,8 +62,8 @@
     <div class="container site-footer__bottom">
       <p>Zomerfestival · 13 tot 15 augustus 2027 · Antwerpen</p>
       <nav class="site-footer__links">
-        <a href="info.html">Info</a>
-        <a href="contact.html">Contact</a>
+        <a href="info.php">Info</a>
+        <a href="contact.php">Contact</a>
         <a href="https://www.instagram.com/">Instagram</a>
       </nav>
     </div>
