@@ -2,6 +2,7 @@
 require_once 'functions.php';
 
 $title = 'Nieuws';
+$page = 'nieuws';
 
 require 'partials/header.php';
 ?>

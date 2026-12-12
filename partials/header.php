@@ -10,11 +10,11 @@
   <header class="site-header">
     <a href="index.php" class="logo">Zomer<span>festival</span></a>
     <nav class="nav">
-      <a href="index.php">Home</a>
-      <a href="lineup.php" class="current">Line-up</a>
-      <a href="tickets.php">Tickets</a>
-      <a href="info.php">Info</a>
-      <a href="nieuws.php">Nieuws</a>
-      <a href="contact.php">Contact</a>
+      <a href="index.php" class="<?= $page === 'home' ? 'current' : '' ?>">Home</a>
+      <a href="lineup.php" class="<?= $page === 'lineup' ? 'current' : '' ?>">Line-up</a>
+      <a href="tickets.php" class="<?= $page === 'tickets' ? 'current' : '' ?>">Tickets</a>
+      <a href="info.php" class="<?= $page === 'info' ? 'current' : '' ?>">Info</a>
+      <a href="nieuws.php" class="<?= $page === 'nieuws' ? 'current' : '' ?>">Nieuws</a>
+      <a href="contact.php" class="<?= $page === 'contact' ? 'current' : '' ?>">Contact</a>
     </nav>
   </header>
