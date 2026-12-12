@@ -1,0 +1,454 @@
+/* ==========================================================================
+   Zomerfestival
+   Eén stylesheet voor de hele site. Je hoeft hier niets aan te veranderen.
+   ========================================================================== */
+
+:root {
+  --night: #16123a;
+  --night-soft: #241e57;
+  --sun: #ffd23f;
+  --coral: #ff5a4e;
+  --sky: #7fd1e8;
+  --paper: #fff8ec;
+  --ink: #16123a;
+  --muted: #5d587d;
+  --radius: 14px;
+  --width: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* De footer staat altijd onderaan, ook op een korte pagina */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+  margin: 0 0 0.5em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Alles in het midden, met een maximale breedte */
+.container {
+  width: min(100% - 40px, var(--width));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.section--dark {
+  background: var(--night);
+  color: var(--paper);
+}
+
+.page-title {
+  padding: 60px 0 10px;
+}
+
+.page-title p {
+  max-width: 640px;
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--coral);
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--night);
+}
+
+.button--light {
+  background: var(--sun);
+  color: var(--night);
+}
+
+.button--light:hover {
+  background: white;
+}
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px max(20px, calc((100% - var(--width)) / 2));
+  background: var(--night);
+  color: var(--paper);
+}
+
+/* Variant: doorzichtig, bovenop de grote foto van de homepage */
+.site-header--overlay {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  background: transparent;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.logo span {
+  color: var(--sun);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nav a {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  background: var(--night-soft);
+}
+
+/* De pagina waar je nu bent */
+.nav a.current {
+  background: var(--sun);
+  color: var(--night);
+}
+
+/* ==========================================================================
+   Homepage
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 640px;
+  padding: 140px 20px 80px;
+  text-align: center;
+  color: var(--paper);
+  background:
+    radial-gradient(circle at 50% 110%, var(--coral) 0 18%, transparent 45%),
+    radial-gradient(circle at 50% 100%, var(--sun) 0 10%, transparent 11%),
+    linear-gradient(180deg, var(--night) 0%, var(--night-soft) 60%, #4a2c6e 100%);
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 10vw, 7rem);
+}
+
+.hero__date {
+  margin: 0 0 30px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--sun);
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.highlight {
+  padding: 30px;
+  border-radius: var(--radius);
+  background: var(--night-soft);
+}
+
+.highlight p {
+  margin: 0;
+  color: var(--sky);
+}
+
+/* ==========================================================================
+   Line-up
+   ========================================================================== */
+
+.lineup__day {
+  margin-top: 50px;
+}
+
+.lineup__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.act {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 200px;
+  padding: 24px;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--sky), var(--night-soft));
+  color: white;
+}
+
+.act--headliner {
+  grid-column: 1 / -1;
+  min-height: 280px;
+  background: linear-gradient(160deg, var(--coral), var(--night));
+}
+
+.act__name {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.act--headliner .act__name {
+  font-size: 2.6rem;
+}
+
+.act__time {
+  margin: 4px 0 0;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+/* ==========================================================================
+   Kaarten: tickets en nieuws
+   ========================================================================== */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px;
+  border-radius: var(--radius);
+  background: white;
+  box-shadow: 0 10px 30px rgb(22 18 58 / 0.08);
+}
+
+.card h2,
+.card h3 {
+  margin: 0;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card .button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.card--featured {
+  background: var(--night);
+  color: var(--paper);
+}
+
+.card--featured p {
+  color: var(--sky);
+}
+
+.price {
+  font-size: 2.6rem;
+  font-weight: 900;
+}
+
+.card__date {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--coral);
+}
+
+/* ==========================================================================
+   Info
+   ========================================================================== */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.faq details {
+  padding: 18px 0;
+  border-bottom: 2px solid var(--night);
+}
+
+.faq summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.faq p {
+  margin: 10px 0 0;
+}
+
+/* ==========================================================================
+   Formulieren
+   ========================================================================== */
+
+.form {
+  display: grid;
+  gap: 18px;
+  max-width: 600px;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  padding: 12px 14px;
+  border: 2px solid var(--night);
+  border-radius: 10px;
+  font: inherit;
+  background: white;
+}
+
+textarea {
+  min-height: 160px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.site-footer {
+  margin-top: 80px;
+  background: var(--night);
+  color: var(--paper);
+}
+
+.newsletter {
+  padding: 60px 0;
+  background: var(--coral);
+  color: white;
+}
+
+.newsletter__form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.newsletter__form input {
+  flex: 1 1 260px;
+  border-color: white;
+}
+
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 0;
+}
+
+.site-footer__bottom p {
+  margin: 0;
+}
+
+.site-footer__links {
+  display: flex;
+  gap: 20px;
+}
+
+/* Variant: zonder nieuwsbrief, voor pagina's die al een formulier hebben */
+.site-footer--compact {
+  margin-top: 40px;
+}
+
+.site-footer--compact .newsletter {
+  display: none;
+}
+
+/* ==========================================================================
+   Kleine schermen
+   ========================================================================== */
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 520px;
+  }
+}
