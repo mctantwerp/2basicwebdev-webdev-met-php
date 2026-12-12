@@ -1,4 +1,4 @@
-  <footer class="site-footer">
+  <footer class="site-footer <?= $footerClass ?? '' ?>">
     <section class="newsletter">
       <div class="container">
         <h2>Mis geen enkele act</h2>

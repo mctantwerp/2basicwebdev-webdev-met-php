@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header <?= $headerClass ?? '' ?>">
     <a href="index.php" class="logo">Zomer<span>festival</span></a>
     <nav class="nav">
       <a href="index.php" class="<?= $page === 'home' ? 'current' : '' ?>">Home</a>

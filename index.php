@@ -3,6 +3,7 @@ require_once 'functions.php';
 
 $title = 'Home';
 $page = 'home';
+$headerClass = 'site-header--overlay';
 
 require 'partials/header.php';
 ?>

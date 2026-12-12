@@ -3,6 +3,7 @@ require_once 'functions.php';
 
 $title = 'Contact';
 $page = 'contact';
+$footerClass = 'site-footer--compact';
 
 require 'partials/header.php';
 ?>
